@@ -35,11 +35,11 @@ Chọn đúng agent bằng `-a`:
 
 ---
 
-## Quy trình Hoạt động (v4)
+## Quy trình Hoạt động (v5)
 1. **Soát brief — dừng hỏi:** Đối chiếu yêu cầu với danh sách mục bắt buộc (mục tiêu, kích cỡ, assets thật, concept & nhân vật, chữ trên ảnh), hỏi gộp phần còn thiếu và chờ trả lời.
 2. **Creative Blueprint:** Phân tích 4 lớp (*Assets & Action → Đại cảnh & VFX → Typography & Hierarchy → Color Palette*).
-3. **Tạo assets & elements — dừng duyệt:** Tạo hình, ghép vào `demo-layout.html` với 2–3 phương án bố cục và chờ user duyệt.
-4. **Xuất Final:** Dùng đúng assets đã duyệt, ghép logo và chữ tiếng Việt bằng HTML rồi xuất PNG.
+3. **Tạo assets & elements — dừng duyệt:** Tạo hình và khối chữ headline riêng, ghép vào `demo-layout.html` với 2–3 phương án bố cục và chờ user duyệt.
+4. **Xuất Final:** Dùng đúng assets đã duyệt, ghép logo, headline và chữ thông tin rồi xuất PNG.
 5. **QA & bàn giao:** Kiểm tra chính tả tiếng Việt, Safe Zone, kèm gợi ý caption.
 
 Muốn bỏ qua bước hỏi hoặc duyệt, nói rõ với agent, ví dụ: "tự quyết hết, ra final luôn".
@@ -50,8 +50,10 @@ skills/mmorpg-fb-design/
 ├── SKILL.md
 └── references/
     ├── fb-ads-specs.md
+    ├── headline-template.html
     ├── idea-bank.md
     ├── layout-wireframe-guide.md
     ├── mmorpg-styles.md
-    └── tool-compat.md
+    ├── tool-compat.md
+    └── typography-guide.md
 ```

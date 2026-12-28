@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<!-- Layered metal headline. Copy the font link, the style, the headline div and the script into poster.html, then edit CONFIG. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&display=swap">
+<style>
+  body { margin: 0; background: #17120f; }
+  #headline { width: 920px; }
+  #headline svg { display: block; width: 100%; height: auto; overflow: visible; }
+</style>
+<div id="headline"></div>
+<script>
+const CONFIG = {
+  font: 'Bangers', weight: 400,
+  // width: share of the block width. The keyword line is the widest and tallest.
+  lines: [{ text: 'XƯA RA NET,', width: .66, x: .04 }, { text: 'GIỜ TRONG TAY', width: 1, x: 0 }],
+  rotate: -4, skew: -5, gap: .02,
+  metal: ['#FFF3C2', '#F3C85F', '#A9651C', '#EDB84F', '#7C3D0E'], // top to bottom
+  outline: '#7E1712', depth: '#260B05'
+};
+(async () => {
+  const c = CONFIG, W = 1000, box = document.getElementById('headline');
+  const face = `"${c.font}","Be Vietnam Pro","Segoe UI",Arial,sans-serif`;
+  const all = c.lines.map(l => l.text).join('');
+  const loaded = await document.fonts.load(`${c.weight} 100px "${c.font}"`, all).catch(() => []);
+  if (!loaded.length) c.weight = 900; // offline fallback fonts need the heavy weight
+  // Measure real ink so every line fits its width and stacked accents never collide
+  const ctx = document.createElement('canvas').getContext('2d');
+  ctx.font = `${c.weight} 100px ${face}`;
+  const RIM = .1, DEPTH = 14; // the outline and extrusion need room between lines too
+  let y = 0, prev = 0;
+  const rows = c.lines.map((l, i) => {
+    const m = ctx.measureText(l.text), k = l.width * W / (m.actualBoundingBoxLeft + m.actualBoundingBoxRight);
+    y += m.actualBoundingBoxAscent * k + (i ? DEPTH + (prev + 100 * k) * RIM / 2 + c.gap * 100 * k : 0);
+    prev = 100 * k;
+    const row = { t: l.text, x: l.x * W + m.actualBoundingBoxLeft * k, y, s: 100 * k };
+    y += m.actualBoundingBoxDescent * k;
+    return row;
+  });
+  const at = r => `x="${r.x}" y="${r.y}" font-size="${r.s}"`;
+  const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const layer = (fill, stroke, extra = '') => rows.map(r =>
+    `<text ${at(r)} fill="${fill}" stroke="${stroke}" stroke-width="${extra ? 0 : r.s * layer.w}" ${extra}>${esc(r.t)}</text>`).join('');
+  let depth = '';
+  layer.w = RIM;
+  for (let i = DEPTH; i > 0; i--) depth += `<g transform="translate(${i * .3} ${i})">${layer(c.depth, c.depth)}</g>`;
+  const rim = layer(c.outline, c.outline);
+  layer.w = .035;
+  const gap = layer(c.depth, c.depth);
+  const pad = 40;
+  box.innerHTML = `<svg viewBox="${-pad} ${-pad} ${W + pad * 2} ${y + pad * 2}" font-family='${face}' font-weight="${c.weight}" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="hl-metal" x1="0" y1="0" x2="0" y2="1">${c.metal.map((h, i) => `<stop offset="${[0, .36, .55, .64, 1][i]}" stop-color="${h}"/>`).join('')}</linearGradient>
+    <filter id="hl-bevel" x="-5%" y="-10%" width="110%" height="125%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".09 .13" numOctaves="4" seed="7" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 .2  0 0 0 0 .08  0 0 0 0 .02  0 0 0 1.5 -.85" result="wear"/>
+      <feComposite in="wear" in2="SourceAlpha" operator="in" result="wearIn"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
+      <feSpecularLighting in="b" surfaceScale="7" specularConstant="1" specularExponent="24" lighting-color="#FFF6D8" result="s"><feDistantLight azimuth="235" elevation="40"/></feSpecularLighting>
+      <feComposite in="s" in2="SourceAlpha" operator="in" result="shine"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="wearIn"/><feMergeNode in="shine"/></feMerge>
+    </filter>
+    <filter id="hl-shadow" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-opacity=".85"/></filter>
+  </defs>
+  <g filter="url(#hl-shadow)" transform="rotate(${c.rotate} ${W / 2} ${y / 2}) skewX(${c.skew})">${depth}${rim}${gap}${layer('url(#hl-metal)', 'none', 'filter="url(#hl-bevel)"')}</g></svg>`;
+})();
+</script>
+</html>

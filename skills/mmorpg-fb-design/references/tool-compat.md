@@ -44,7 +44,7 @@ Khung có kích thước pixel cố định. Ví dụ `4:5` (đổi hai số cho
 ## 3. Khi Không Tạo Được Ảnh
 
 Giao cho user đủ 3 thứ:
-1. **Prompt tạo ảnh nền** hoàn chỉnh, ghi rõ tỷ lệ và yêu cầu không có chữ, logo, watermark.
+1. **Prompt tạo ảnh nền** hoàn chỉnh, ghi rõ tỷ lệ và yêu cầu không có chữ, logo, watermark. Headline dựng bằng Cách B trong [typography-guide.md](typography-guide.md).
 2. **`poster.html`** đã có đủ chữ, logo và màu, trỏ tới `background.png`. Khi chưa có ảnh, nền gradient theo palette phải giữ chữ đọc được.
 3. **Hướng dẫn:** lưu ảnh tạo được thành `background.png` cùng thư mục với `poster.html`, rồi mở lại file hoặc gửi ảnh cho agent để xuất PNG. Liệt kê tên mọi file ảnh khác (logo, nhân vật) cần đặt cùng thư mục.
 
@@ -105,12 +105,11 @@ Sau khi xuất, **kiểm tra file PNG mới có tồn tại và kích thước t
 
 ## 6. Font Tiếng Việt Dự phòng
 
-Luôn khai báo font dự phòng để chữ vẫn đúng dấu khi không có mạng:
+Bảng này dành cho chữ thông tin; headline làm theo [typography-guide.md](typography-guide.md). Luôn khai báo font dự phòng để chữ vẫn đúng dấu khi không có mạng:
 
 | Nhóm chữ | `font-family` |
 | :--- | :--- |
-| Sans đậm (Headline chiến, Sub-text, CTA) | `"Be Vietnam Pro", "Montserrat", "Segoe UI", "Helvetica Neue", "Noto Sans", Arial, sans-serif` |
+| Sans đậm (Sub-text, CTA) | `"Be Vietnam Pro", "Montserrat", "Segoe UI", "Helvetica Neue", "Noto Sans", Arial, sans-serif` |
 | Serif cổ trang | `"Playfair Display", "Palatino Linotype", Palatino, "Noto Serif", "Times New Roman", serif` |
-| Thư pháp | `"Charm", "Dancing Script", "Palatino Linotype", "Times New Roman", serif` |
 
-Font dự phòng khác nhau giữa các máy nên độ rộng chữ có thể đổi. Luôn xem lại PNG cuối để bắt lỗi tràn dòng hoặc thiếu dấu. Nếu font thư pháp hiện sai dấu, chuyển sang nhóm Serif.
+Font dự phòng khác nhau giữa các máy nên độ rộng chữ có thể đổi. Luôn xem lại PNG cuối để bắt lỗi tràn dòng hoặc thiếu dấu.

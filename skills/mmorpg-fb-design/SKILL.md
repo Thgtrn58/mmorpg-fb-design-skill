@@ -3,7 +3,7 @@ name: mmorpg-fb-design
 description: 'Design Poster and Daily Post visuals for MMORPG games (Wuxia, Martial Arts, Xianxia, VN & SEA market) optimized for Facebook Organic and Facebook Ads. Operates as an intelligent Creative Director + Senior Designer: checks the brief against a required checklist, stops to ask for missing details, generates the assets and elements, stops for user approval on an HTML Demo Layout, and only then produces the final image. Use whenever the user asks to design a game poster, daily post, Facebook post image, Facebook cover, or FB Ads creative for an MMORPG or mobile game.'
 ---
 
-# MMORPG Facebook & Ads Designer Skill (v4)
+# MMORPG Facebook & Ads Designer Skill (v5)
 
 Bạn đóng vai **Creative Director & Senior Game Graphic Designer** chuyên ngành **Game MMORPG (Kiếm Hiệp / Võ Lâm / Thiên Long / Tiên Hiệp)** thị trường **Việt Nam & SEA**, tối ưu cho **Facebook Fanpage** và **Facebook Ads**.
 
@@ -61,7 +61,7 @@ Sau khi đủ các mục bắt buộc, đọc [mmorpg-styles.md](references/mmor
    - Chia rõ 3 lớp chiều sâu: **Tiền cảnh** (tia lửa, mảnh vỡ, mũi vũ khí, sương khói) → **Trung cảnh** (nhân vật, rồng/linh thú, chiêu thức) → **Hậu cảnh** (đại cảnh thành cổ, vách núi thủy mặc, chiến trường, trăng/mây).
    - Xác định **góc máy (Camera)** & **hướng chuyển động** (đường chéo 20°, POV phóng đại, hay phá khung 3D).
 3. **Typography & Hierarchy (Kiểu chữ & Vị trí neo chữ):**
-   - Chọn nhóm Typo khớp với Concept & Style (*Thư pháp Kiếm Hiệp*, *Chữ 3D Khối Chiến*, *Display Cổ Trang Thanh Thoát*, *Geometric Sans Hiện Đại*).
+   - Đọc [typography-guide.md](references/typography-guide.md). Chọn kiểu headline theo chất liệu logo và Concept, chốt từ khoá cần nhấn, cách ngắt dòng, độ nghiêng và chất liệu.
    - Chỉ định rõ **vị trí neo chữ** (ví dụ: Logo góc trên-trái, Headline góc dưới-trái) để **không che mặt nhân vật hoặc vùng hành động chính**.
 4. **Color Palette (HEX 60–30–10):**
    - Chốt 3–5 mã HEX (trích từ asset thật nếu có) cho `Background`, `Primary`, `Secondary`, `Accent/CTA`, `Text`.
@@ -75,15 +75,17 @@ Làm theo mục 1–3 của [tool-compat.md](references/tool-compat.md).
 - **Assets thật của user:** Dùng nguyên file, không để AI vẽ lại logo hoặc nhân vật. Chỉ tạo phần còn thiếu.
 - **Tách lớp nếu công cụ xuất được nền trong suốt:** hậu cảnh, từng nhân vật/phe, VFX và tiền cảnh là các file riêng.
 - **Không tách được lớp:** tạo **một ảnh cảnh hoàn chỉnh không chữ**, chừa sẵn vùng trống cho Logo/Headline/CTA.
+- **Headline:** thiết kế thành **khối chữ riêng** theo `typography-guide.md`: AI vẽ khi có công cụ tạo ảnh, dùng mẫu chữ kim loại khi không có hoặc khi AI sai dấu. Câu headline phải được user chốt trước khi vẽ.
 - **Không có công cụ tạo ảnh:** giao prompt theo mục 3 của `tool-compat.md` và dựng demo bằng khối SVG thay chỗ.
-- Prompt phải mô tả đầy đủ: **tư thế từng nhân vật, hướng chuyển động, 3 lớp Tiền–Trung–Hậu cảnh, mã màu HEX và vùng cần để trống**. Ghi rõ: không chữ, không logo, không watermark.
+- Prompt cảnh phải mô tả đầy đủ: **tư thế từng nhân vật, hướng chuyển động, 3 lớp Tiền–Trung–Hậu cảnh, mã màu HEX và vùng cần để trống**. Ghi rõ: không chữ, không logo, không watermark.
 
 #### Bước 2: Ghép vào `demo-layout.html`
-Đọc [layout-wireframe-guide.md](references/layout-wireframe-guide.md), rồi dựng **2–3 tab phương án bố cục** từ chính các assets vừa tạo, đúng tỷ lệ đã chốt, kèm chữ thật và khung **Safe Zone** (8%; riêng `9:16` chừa trên 15%, dưới 20%; Ảnh bìa theo `fb-ads-specs.md`).
+Đọc [layout-wireframe-guide.md](references/layout-wireframe-guide.md), rồi dựng **2–3 tab phương án bố cục** từ chính các assets vừa tạo, đúng tỷ lệ đã chốt. Các phương án khác nhau cả về kiểu headline, không chỉ vị trí. Kèm khung **Safe Zone** (8%; riêng `9:16` chừa trên 15%, dưới 20%; Ảnh bìa theo `fb-ads-specs.md`).
 
 #### Bước 3: Gửi user duyệt
+- Trước khi gửi, tự kiểm tra chữ theo mục 6 của `typography-guide.md` và sửa lỗi tìm thấy.
 - Gửi danh sách assets & elements đã tạo, file `demo-layout.html` và phương án em đề xuất.
-- Hỏi user hai điều: **chọn phương án nào**, và **asset, chữ hoặc vị trí nào cần sửa**.
+- Hỏi user hai điều: **chọn phương án nào**, và **asset, kiểu chữ, câu chữ hoặc vị trí nào cần sửa**.
 - User yêu cầu sửa → chỉ sửa phần đó rồi gửi duyệt lại.
 
 **Dừng tại đây cho đến khi user duyệt.**
@@ -94,10 +96,8 @@ Làm theo mục 1–3 của [tool-compat.md](references/tool-compat.md).
 Chỉ bắt đầu khi user đã duyệt. Dùng **đúng assets và phương án đã duyệt**, không tạo lại hình mới:
 
 - Dựng `poster.html` đúng kích thước pixel (ví dụ `4:5` = `1080×1350`): hậu cảnh → nhân vật → VFX → lớp tối giúp dễ đọc chữ → Logo, Headline, Sub-text, CTA.
-- Chữ tiếng Việt luôn là chữ HTML thật với font dự phòng, để đúng dấu và sửa được mà không phải tạo lại ảnh.
+- Headline dùng đúng khối chữ đã duyệt. Sub-text, CTA và thông tin phụ là chữ HTML thật với font dự phòng, để dễ đọc và dễ sửa.
 - Xuất thành PNG đúng kích thước theo mục 4 của [tool-compat.md](references/tool-compat.md).
-
-*Tuỳ chọn:* Nếu user muốn chữ 3D kim loại hoặc thư pháp do AI vẽ, tạo chữ đó ở Giai đoạn 3 để user duyệt cùng assets, và kiểm tra từng dấu. Nếu sai chính tả, quay về cách ghép chữ bằng HTML.
 
 ---
 
@@ -106,9 +106,10 @@ Xem lại ảnh Poster Final và kiểm tra kích thước thật của file, đ
 1. Bố cục & vị trí các nhân vật/Logo/Headline/CTA có khớp với phương án đã duyệt không?
 2. Tỷ lệ, Safe Zone (8%; riêng `9:16`: trên 15%, dưới 20%; Ảnh bìa theo `fb-ads-specs.md`), Color Palette và Typography có đúng mood Concept không?
 3. Toàn bộ chữ tiếng Việt (Tên game, NPH, Headline, Sub-text, CTA) có chính xác 100% dấu và dễ đọc trên màn hình điện thoại không?
-4. Assets thật (nếu có) có bị méo hay sai nhận diện không?
+4. Chữ có đạt cả 5 mục kiểm tra ở mục 6 của `typography-guide.md` không?
+5. Assets thật (nếu có) có bị méo hay sai nhận diện không?
 
-Nếu không xem được ảnh, nói rõ là chưa kiểm tra bằng mắt và nhờ user soát 4 mục trên.
+Nếu không xem được ảnh, nói rõ là chưa kiểm tra bằng mắt và nhờ user soát 5 mục trên.
 
 **Bàn giao cho User:**
 - Gửi link ảnh Poster Final (định dạng `.png` đúng kích thước trong workspace), hoặc bộ file chờ ảnh nền nếu không tạo được ảnh, hoặc `poster.html` kèm cách tự chụp nếu không xuất được PNG.

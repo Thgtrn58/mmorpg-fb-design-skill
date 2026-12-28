@@ -52,27 +52,8 @@ Tài liệu tham chiếu phong cách thiết kế cho dòng game Kiếm Hiệp /
 
 ---
 
-## 2. Hệ thống Typography theo Concept & Style (Bắt buộc chốt ở Giai đoạn 2)
-
-Không dùng font chữ chung chung; chọn **1 nhóm Typography** khớp với Concept & Art Style:
-
-1. **Thư pháp Kiếm Hiệp (Brush Calligraphy):**
-   - *Đặc điểm:* Nét cọ mực tàu bay bổng, có độ xước cọ tự nhiên, có thể đi kèm ấn triện đỏ hoặc hiệu ứng vàng lá (gold leaf).
-   - *Hợp với:* Hoài Niệm Võ Lâm, Kỷ Niệm, Ra mắt Môn Phái cổ điển, Câu chuyện giang hồ.
-2. **Chữ 3D Khối Chiến (Heavy 3D Metallic Bevel):**
-   - *Đặc điểm:* Nét dày vuông vức, vát cạnh kim loại vàng/đồng hoặc thép sáng, có viền tối dày + tia lửa/phát sáng để dừng mắt trên Newsfeed.
-   - *Hợp với:* Khai Mở Server Mới, Đua Top Lực Chiến, Công Thành Chiến, Ads chuyển đổi cao.
-3. **Display Cổ Trang Thanh Thoát (High-Contrast Display Serif):**
-   - *Đặc điểm:* Nét thanh–đậm tương phản rõ, dáng chữ cao sang, hiệu ứng phát sáng nhẹ (outer glow) hoặc ánh kim mảnh.
-   - *Hợp với:* Tiên Hiệp / Kiếm Hiệp 3D Hiện Đại, Teaser Nhân Vật, Thời Trang / Thú Cưỡi mới.
-4. **Hiện Đại Gọn Nét (Bold Geometric Sans + UI Badge):**
-   - *Đặc điểm:* Chữ không chân đậm, thẳng thớm, đóng khung badge/thẻ rõ ràng để đọc lướt trong 1 giây trên điện thoại.
-   - *Hợp với:* Daily Post, Phát Giftcode, Tip/Guide, Meme, Thông báo nhanh.
-
-**Quy tắc Ghép cặp (Font Pairing):**
-- **Headline:** Dùng 1 trong 4 nhóm cá tính trên để tạo điểm nhấn.
-- **Sub-text & CTA:** Luôn dùng **Sans-serif đậm, gọn, khoảng cách chữ thoáng** (đặc biệt với dấu tiếng Việt) để đảm bảo đọc rõ ngay cả ở kích thước nhỏ trên màn hình điện thoại.
-- **Font dự phòng:** Khi dựng HTML, dùng chuỗi `font-family` ở mục 6 của [tool-compat.md](tool-compat.md).
+## 2. Typography
+Chọn và dựng chữ theo [typography-guide.md](typography-guide.md) (chốt ở Giai đoạn 2). Dòng *Typography* của từng Art Style ở trên là định hướng chất liệu cho headline.
 
 ---
 

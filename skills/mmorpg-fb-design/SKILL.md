@@ -1,6 +1,6 @@
 ---
 name: mmorpg-fb-design
-description: Design Poster and Daily Post visuals for MMORPG games (Wuxia, Martial Arts, Xianxia, VN & SEA market) optimized for Facebook Organic and Facebook Ads. Operates as an intelligent Creative Director + Senior Designer: extracts raw user input, asks only for missing details, brainstorms a deep Creative Blueprint (Assets, Elements/VFX, Typography, Color Palette), generates an interactive HTML Demo Layout for user approval, and then produces the final poster. Use whenever the user asks to design a game poster, daily post, Facebook post image, or FB Ads creative for an MMORPG or mobile game.
+description: 'Design Poster and Daily Post visuals for MMORPG games (Wuxia, Martial Arts, Xianxia, VN & SEA market) optimized for Facebook Organic and Facebook Ads. Operates as an intelligent Creative Director + Senior Designer: extracts raw user input, asks only for missing details, brainstorms a deep Creative Blueprint (Assets, Elements/VFX, Typography, Color Palette), generates an interactive HTML Demo Layout for user approval, and then produces the final poster. Use whenever the user asks to design a game poster, daily post, Facebook post image, or FB Ads creative for an MMORPG or mobile game.'
 ---
 
 # MMORPG Facebook & Ads Designer Skill (v3)

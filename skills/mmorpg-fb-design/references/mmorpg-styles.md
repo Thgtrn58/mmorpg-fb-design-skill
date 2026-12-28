@@ -52,7 +52,7 @@ Tài liệu tham chiếu phong cách thiết kế cho dòng game Kiếm Hiệp /
 
 ---
 
-## 2. Hệ thống Typography theo Concept & Style (Bắt buộc chốt ở Bước 2)
+## 2. Hệ thống Typography theo Concept & Style (Bắt buộc chốt ở Giai đoạn 2)
 
 Không dùng font chữ chung chung; chọn **1 nhóm Typography** khớp với Concept & Art Style:
 
@@ -72,12 +72,13 @@ Không dùng font chữ chung chung; chọn **1 nhóm Typography** khớp với 
 **Quy tắc Ghép cặp (Font Pairing):**
 - **Headline:** Dùng 1 trong 4 nhóm cá tính trên để tạo điểm nhấn.
 - **Sub-text & CTA:** Luôn dùng **Sans-serif đậm, gọn, khoảng cách chữ thoáng** (đặc biệt với dấu tiếng Việt) để đảm bảo đọc rõ ngay cả ở kích thước nhỏ trên màn hình điện thoại.
+- **Font dự phòng:** Khi dựng HTML, dùng chuỗi `font-family` ở mục 6 của [tool-compat.md](tool-compat.md).
 
 ---
 
 ## 3. Luật Phân tích & Suggest từ Assets thật của User
 Khi user cung cấp **Logo game, Nhân vật tách nền (PNG), Screenshot in-game, hoặc Banner mẫu**:
-1. **Phân tích DNA hình ảnh:** Quan sát kỹ bằng `read_file`:
+1. **Phân tích DNA hình ảnh:** Xem kỹ ảnh (nếu không xem được, hỏi user theo mục 1 của [tool-compat.md](tool-compat.md)):
    - *Nét đồ họa:* 2D vẽ tay cổ điển, 3D PBR điện ảnh, hay chibi/UI sáng?
    - *Ánh sáng & Mood:* Tối gắt tương phản cao, ấm áp hoài cổ, hay rực rỡ neon?
    - *Chữ trên Logo (nếu có):* Thư pháp, chữ khối 3D, hay serif mảnh?

@@ -1,11 +1,11 @@
 # Quy chuẩn Xuất HTML Demo Layout (`demo-layout.html`)
 
-Dùng tài liệu này ở **Giai đoạn 3** để sinh một file HTML trực quan giúp user xem trước và chốt bố cục trước khi tốn lượt gọi `image-generator` tạo Poster Final.
+Dùng tài liệu này ở **Giai đoạn 3** để sinh một file HTML trực quan giúp user xem trước và chốt bố cục trước khi tốn lượt tạo ảnh cho Poster Final.
 
 ---
 
 ## 1. Nguyên tắc Cốt lõi của HTML Demo Layout
-- **Độc lập, mở ngay được:** Chỉ dùng 1 file HTML duy nhất (CSS + SVG inline, có thể nhúng Google Fonts tiếng Việt như `Playfair Display`, `Montserrat`, `Be Vietnam Pro`, `Charm`/`Dancing Script` để giả lập cảm giác thư pháp/serif/sans). Không cần build step hay backend.
+- **Độc lập, mở ngay được:** Chỉ dùng 1 file HTML duy nhất (CSS + SVG inline, có thể nhúng Google Fonts tiếng Việt như `Playfair Display`, `Montserrat`, `Be Vietnam Pro`, `Charm`/`Dancing Script` để giả lập cảm giác thư pháp/serif/sans; luôn kèm font dự phòng ở mục 6 của [tool-compat.md](tool-compat.md) để đúng dấu khi không có mạng). Không cần build step hay backend.
 - **Đa phương án (2–3 Tabs):** Luôn tạo **2–3 tab phương án bố cục** khác nhau trong cùng file (ví dụ: *Option A: Đại Cảnh Đường Chéo*, *Option B: Phá Khung 3D Pop-Out*, *Option C: POV Phối Cảnh Cực Đại*) để user bấm chuyển so sánh ngay.
 - **Đúng Tỷ lệ Khung hình:** Khung preview (`.canvas`) phải giữ chính xác `aspect-ratio` đã chốt (`4 / 5`, `1 / 1`, `9 / 16`, `16 / 9`).
 
@@ -26,4 +26,4 @@ Dùng tài liệu này ở **Giai đoạn 3** để sinh một file HTML trực 
 
 ## 3. Lưu ý Kỹ thuật
 - Nếu user có gửi **assets thật** (logo PNG, nhân vật PNG), có thể nhúng trực tiếp đường dẫn tương đối/tuyệt đối của asset vào thẻ `<img>` trong HTML Demo để user thấy luôn vị trí ghép thật!
-- Sau khi xuất file `demo-layout.html` vào workspace, nhắc user mở xem (hoặc dùng `browser` subagent mở/chụp preview nếu user muốn xem ngay trong khung chat).
+- Sau khi xuất file `demo-layout.html` vào workspace, nhắc user mở xem (hoặc tự chụp preview nếu agent có công cụ trình duyệt và user muốn xem ngay trong khung chat).

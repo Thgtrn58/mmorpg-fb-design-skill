@@ -7,7 +7,7 @@
 | **`1:1`** | `1080 × 1080` (hoặc `1200 × 1200`) | Daily Post, Feed Ads đa dụng, Carousel Ads | Dễ nhìn trên cả Desktop & Mobile, an toàn nhất cho mọi placement. |
 | **`4:5`** | `1080 × 1350` | Mobile Newsfeed Ads, Poster Event/Open Server | Chiếm diện tích hiển thị dọc lớn nhất trên Mobile Feed, CTR thường cao hơn 1:1. |
 | **`9:16`** | `1080 × 1920` | Facebook Reels, Stories, Story Ads | Chừa khoảng trống 15% trên cùng (tên Page) và 20% dưới cùng (nút CTA/Caption). |
-| **`16:9`** | `1200 × 628` hoặc `1920 × 1080` | Link Ads, Event Cover, Banner thông báo dài | Chữ phải to, ít chi tiết nhỏ vì hiển thị ngang trên mobile khá nhỏ. |
+| **`16:9`** | `1920 × 1080` (Link Ads: `1200 × 628`, tỷ lệ `1.91:1`) | Link Ads, Event Cover, Banner thông báo dài | Demo phải dùng đúng tỷ lệ của kích thước xuất. Chữ phải to, ít chi tiết nhỏ vì hiển thị ngang trên mobile khá nhỏ. |
 
 ---
 
@@ -52,7 +52,7 @@
 
 ## 3. Safe Zone & Quy tắc Ads (Bắt buộc kiểm tra)
 - **Mật độ chữ (Text Density):** Dù Facebook đã bỏ luật 20% cứng, Ads có text gọn (dưới ~20–25% diện tích ảnh, tối đa 1 Headline + 2–3 dòng phụ + 1 CTA) vẫn cho CPM tốt và dễ đọc trên điện thoại.
-- **Lề an toàn (Margin):** Cách mép ảnh tối thiểu **6–8%** cho toàn bộ text và logo để không bị crop khi hiển thị preview.
+- **Lề an toàn (Margin):** Cách mép ảnh tối thiểu **8%** (riêng `9:16`: trên 15%, dưới 20%) cho toàn bộ text và logo để không bị crop khi hiển thị preview.
 - **Thứ bậc thị giác (Visual Hierarchy):**
   1. **Mắt nhìn đầu tiên:** Nhân vật / Hiệu ứng / Con số lớn (ví dụ: *TẶNG 10.000 KNB*, *10:00 28/12*).
   2. **Mắt nhìn thứ hai:** Headline chính + Logo game.

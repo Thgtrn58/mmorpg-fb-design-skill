@@ -7,7 +7,8 @@
 | **`1:1`** | `1080 × 1080` (hoặc `1200 × 1200`) | Daily Post, Feed Ads đa dụng, Carousel Ads | Dễ nhìn trên cả Desktop & Mobile, an toàn nhất cho mọi placement. |
 | **`4:5`** | `1080 × 1350` | Mobile Newsfeed Ads, Poster Event/Open Server | Chiếm diện tích hiển thị dọc lớn nhất trên Mobile Feed, CTR thường cao hơn 1:1. |
 | **`9:16`** | `1080 × 1920` | Facebook Reels, Stories, Story Ads | Chừa khoảng trống 15% trên cùng (tên Page) và 20% dưới cùng (nút CTA/Caption). |
-| **`16:9`** | `1920 × 1080` (Link Ads: `1200 × 628`, tỷ lệ `1.91:1`) | Link Ads, Event Cover, Banner thông báo dài | Demo phải dùng đúng tỷ lệ của kích thước xuất. Chữ phải to, ít chi tiết nhỏ vì hiển thị ngang trên mobile khá nhỏ. |
+| **`16:9`** | `1920 × 1080` (Link Ads: `1200 × 628`, tỷ lệ `1.91:1`) | Link Ads, Banner thông báo dài | Demo phải dùng đúng tỷ lệ của kích thước xuất. Chữ phải to, ít chi tiết nhỏ vì hiển thị ngang trên mobile khá nhỏ. |
+| **Ảnh bìa Fanpage** | `1640 × 924` | Ảnh bìa (Cover) của Fanpage | Máy tính cắt bớt trên/dưới, chỉ còn khoảng `1640 × 607` ở giữa. Đặt logo, chữ và mặt nhân vật trong vùng giữa này, cách hai bên tối thiểu 8%. Tránh đặt nội dung quan trọng ở góc dưới-trái vì ảnh đại diện có thể che. |
 
 ---
 

@@ -35,11 +35,14 @@ Chọn đúng agent bằng `-a`:
 
 ---
 
-## Quy trình Hoạt động (v3)
-1. **Nhận Brief thông minh:** Tự bóc tách thông tin đầu vào, chỉ hỏi phần còn thiếu; gợi ý concept nếu chưa có ý tưởng; tự động đọc & phân tích **assets thật** (logo, nhân vật PNG, screenshot) để suggest Style, Typography và bảng màu HEX.
-2. **Brainstorm Creative Blueprint:** Phân tích sâu 4 lớp (*Assets & Action → Đại cảnh & VFX → Typography & Hierarchy → Color Palette*).
-3. **HTML Demo Layout (`demo-layout.html`):** Xuất wireframe tương tác nhiều phương án bố cục đúng tỷ lệ (`4:5`, `1:1`, `9:16`, `16:9`) kèm Safe Zone 8% để user duyệt trước khi gen ảnh cuối.
-4. **Sản xuất & QA:** Tạo ảnh nền không chữ, ghép logo và chữ tiếng Việt bằng HTML rồi xuất Poster Final PNG, kiểm tra chính tả tiếng Việt & Safe Zone, kèm gợi ý caption Facebook Ads.
+## Quy trình Hoạt động (v4)
+1. **Soát brief — dừng hỏi:** Đối chiếu yêu cầu với danh sách mục bắt buộc (mục tiêu, kích cỡ, assets thật, concept & nhân vật, chữ trên ảnh), hỏi gộp phần còn thiếu và chờ trả lời.
+2. **Creative Blueprint:** Phân tích 4 lớp (*Assets & Action → Đại cảnh & VFX → Typography & Hierarchy → Color Palette*).
+3. **Tạo assets & elements — dừng duyệt:** Tạo hình, ghép vào `demo-layout.html` với 2–3 phương án bố cục và chờ user duyệt.
+4. **Xuất Final:** Dùng đúng assets đã duyệt, ghép logo và chữ tiếng Việt bằng HTML rồi xuất PNG.
+5. **QA & bàn giao:** Kiểm tra chính tả tiếng Việt, Safe Zone, kèm gợi ý caption.
+
+Muốn bỏ qua bước hỏi hoặc duyệt, nói rõ với agent, ví dụ: "tự quyết hết, ra final luôn".
 
 ## Cấu trúc Thư mục
 ```text

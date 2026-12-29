@@ -66,5 +66,5 @@ Khi user cung cấp **Logo game, Nhân vật tách nền (PNG), Screenshot in-ga
 2. **Tự động Suggest Style & Typography:** Đề xuất **1–2 Art Style + 1–2 hướng Typo** đồng bộ với DNA của asset (ví dụ: nhân vật 3D ánh sáng lạnh + logo thư pháp → suggest *Style 4 + Typo Thư pháp hoặc Display Thanh Thoát*, tránh dùng chữ 3D lửa quá thô làm chọi nét).
 3. **Tự động Suggest Color Palette:**
    - Giữ **màu chủ đạo của Logo / Trang phục nhân vật** làm **Anchor Color** (trích mã HEX cụ thể).
-   - Chọn màu nền (Background) có độ tương phản cao để Logo và nhân vật bật lên rõ ràng (ví dụ: Logo vàng/đỏ → ưu tiên nền tối sâu `#0B0F19` hoặc xanh trầm, tránh nền vàng cam rực).
+   - Chọn màu nền (Background) có độ tương phản cao để Logo và nhân vật bật lên rõ ràng (ví dụ: Logo vàng/đỏ → ưu tiên nền tối sâu `#0B0F19` hoặc xanh trầm, tránh nền vàng cam rực). User hoặc ảnh mẫu chọn tông vàng cam thì theo tông đó, và làm tối riêng vùng sau logo hoặc đặt logo lên bảng tối màu.
    - Giới hạn tối đa **3 nhóm màu chính** (60% Nền – 30% Chủ thể/Khung – 10% Accent/CTA).

@@ -14,6 +14,8 @@ Skill này mô tả **việc cần làm**, không bắt buộc công cụ cụ t
 
 ## 2. Khung `poster.html`
 
+Poster nhiều lớp thì bắt đầu từ [depth-template.html](depth-template.html). Khung tối giản dưới đây dành cho trường hợp chỉ có một ảnh nền.
+
 Khung có kích thước pixel cố định. Ví dụ `4:5` (đổi hai số cho tỷ lệ khác):
 
 ```html
@@ -44,9 +46,9 @@ Khung có kích thước pixel cố định. Ví dụ `4:5` (đổi hai số cho
 ## 3. Khi Không Tạo Được Ảnh
 
 Giao cho user đủ 3 thứ:
-1. **Prompt tạo ảnh nền** hoàn chỉnh, ghi rõ tỷ lệ và yêu cầu không có chữ, logo, watermark. Headline dựng bằng Cách B trong [typography-guide.md](typography-guide.md).
-2. **`poster.html`** đã có đủ chữ, logo và màu, trỏ tới `background.png`. Khi chưa có ảnh, nền gradient theo palette phải giữ chữ đọc được.
-3. **Hướng dẫn:** lưu ảnh tạo được thành `background.png` cùng thư mục với `poster.html`, rồi mở lại file hoặc gửi ảnh cho agent để xuất PNG. Liệt kê tên mọi file ảnh khác (logo, nhân vật) cần đặt cùng thư mục.
+1. **Prompt tạo ảnh** cho từng lớp theo [depth-guide.md](depth-guide.md), ghi rõ tỷ lệ và yêu cầu không có chữ, logo, watermark. Headline dựng bằng Cách B trong [typography-guide.md](typography-guide.md).
+2. **`poster.html`** đã có đủ chữ, logo và màu, với ô đã xếp chỗ và tên file ảnh của từng lớp (ví dụ `background.png`, `hero.png`). Khi chưa có ảnh, nền gradient theo palette phải giữ chữ đọc được.
+3. **Hướng dẫn:** lưu ảnh tạo được đúng tên file của từng lớp, cùng thư mục với `poster.html`, rồi mở lại file hoặc gửi ảnh cho agent để xuất PNG. Liệt kê tên mọi file ảnh khác (logo, nhân vật) cần đặt cùng thư mục.
 
 Gọi đây là bản chờ ảnh nền, không gọi là Poster Final.
 

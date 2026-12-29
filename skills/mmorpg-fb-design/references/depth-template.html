@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<!--
+  Layered depth poster. Layers are listed from far to near; keep that order.
+  1. Set the poster size and place every .slot first. A slot without an image shows a labelled block.
+  2. Draw each layer to fit its slot, then put <img src="..."> inside it.
+  3. Cutouts: class "green" or "magenta" on the img matches its flat backdrop; a transparent PNG needs neither.
+  4. Mark faces, acting hands, logos and text with <i class="keep">, then open the file with #zones or #gray to check.
+-->
+<style>
+  body { margin: 0; }
+  .poster { position: relative; width: 1080px; height: 1080px; overflow: hidden; background: #F0A53A; isolation: isolate; }
+  .poster > * { position: absolute; }
+  .slot { left: var(--x); top: var(--y); width: var(--w); }
+  .slot img { display: block; width: 100%; }
+  .slot:not(:has(img)) { height: var(--h); outline: 3px dashed #fff; outline-offset: -3px; background: #0005; }
+  .slot:not(:has(img))::after { content: attr(data-name); font: 700 26px "Segoe UI", Arial, sans-serif; color: #fff; padding: 12px; display: block; }
+  .flip { transform: scaleX(-1); }
+
+  /* Far layers: lighter, softer, closer to the background colour */
+  .sky { inset: 0; background: radial-gradient(circle at 78% 12%, #FFF3C4, #F6B93B 38%, #C8661A 80%, #8A3A10); }
+  .sky img { width: 100%; height: 100%; object-fit: cover; }
+  .far { filter: saturate(.7) contrast(.82) brightness(1.12) blur(1.2px); }
+  .mid { filter: saturate(.88) contrast(.93) brightness(1.05); }
+  .haze { left: -10%; right: -10%; height: 36%; filter: blur(22px); background: radial-gradient(ellipse at 50% 60%, #FFE9A8D9, #FFD47A00 70%); }
+
+  /* Tilted panel: the near edge is taller. The stacked shadows are its thickness. */
+  .stage { inset: 0; perspective: 1100px; }
+  .panel { position: absolute; left: 60px; top: 120px; width: 860px; height: 510px; transform: rotateY(24deg) rotateX(3deg) rotateZ(2deg);
+    box-sizing: border-box; border: 10px solid #F3C86B; border-radius: 14px; background: #7B3F10 center / cover no-repeat;
+    box-shadow: -3px 3px 0 #A5601C, -6px 6px 0 #A5601C, -9px 9px 0 #7B3F10, -12px 12px 0 #7B3F10, -30px 50px 60px #5A2407AA; }
+
+  /* Near layers: full contrast, contact shadow, thin rim on the lit side */
+  .near { filter: drop-shadow(1px -1px 1px #FFE7B0) drop-shadow(-8px 14px 12px #4A1D0699); }
+  .ground { height: 46px; border-radius: 50%; background: #3A1604; opacity: .5; filter: blur(16px); }
+  .vfx { mix-blend-mode: screen; }              /* smoke, fire and sparks drawn on black */
+  .front { filter: blur(3px) saturate(1.1); }   /* cropped by the poster edge */
+
+  img.green { filter: url(#key-green); }
+  img.magenta { filter: url(#key-magenta); }
+
+  .keep { position: absolute; display: none; }
+  .zones .keep { display: block; z-index: 99; background: #F008; outline: 3px solid #F00; }
+  .gray { filter: grayscale(1); }
+</style>
+
+<svg width="0" height="0" style="position:absolute">
+  <!-- Difference keys: only the backdrop hue turns transparent, so gold, red and white clothing stay solid -->
+  <filter id="key-green" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feColorMatrix in="SourceGraphic" result="r" values="1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 1"/>
+    <feColorMatrix in="SourceGraphic" result="g" values="0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 1"/>
+    <feColorMatrix in="SourceGraphic" result="b" values="0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 1"/>
+    <feBlend in="r" in2="b" mode="lighten" result="m"/>
+    <feComposite in="g" in2="m" operator="arithmetic" k1="0" k2="-1" k3="1" k4="1" result="t"/>
+    <feColorMatrix in="t" result="mask" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.7 0 0 0 -.6"/>
+    <feColorMatrix in="t" result="spill" values="0 0 0 0 1 0 1 0 0 0 0 0 0 0 1 0 0 0 0 1"/>
+    <feComposite in="SourceGraphic" in2="spill" operator="arithmetic" k1="0" k2="1" k3="1" k4="-1" result="clean"/>
+    <!-- Hair and fur carry backdrop light: cap it harder in a thin band along the silhouette -->
+    <feColorMatrix in="clean" result="tint" values="1 0 0 0 0 .66 0 .34 0 0 0 0 1 0 0 0 0 0 1 0"/>
+    <feBlend in="clean" in2="tint" mode="darken" result="hair"/>
+    <feMorphology in="mask" operator="erode" radius="5" result="core"/>
+    <feGaussianBlur in="core" stdDeviation="2" result="core"/>
+    <feComposite in="clean" in2="core" operator="in" result="inside"/>
+    <feMerge result="both"><feMergeNode in="hair"/><feMergeNode in="inside"/></feMerge>
+    <feComposite in="both" in2="mask" operator="in"/>
+  </filter>
+  <filter id="key-magenta" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feColorMatrix in="SourceGraphic" result="r" values="1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 1"/>
+    <feColorMatrix in="SourceGraphic" result="g" values="0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 1"/>
+    <feColorMatrix in="SourceGraphic" result="b" values="0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 1"/>
+    <feBlend in="r" in2="b" mode="darken" result="m"/>
+    <feComposite in="g" in2="m" operator="arithmetic" k1="0" k2="1" k3="-1" k4="1" result="t"/>
+    <feColorMatrix in="t" result="mask" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.7 0 0 0 -.6"/>
+    <feColorMatrix in="t" result="spill" values="1 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 1"/>
+    <feComposite in="SourceGraphic" in2="spill" operator="arithmetic" k1="0" k2="1" k3="1" k4="-1" result="clean"/>
+    <feComposite in="clean" in2="mask" operator="in"/>
+  </filter>
+</svg>
+
+<div class="poster">
+  <div class="sky"></div>
+  <div class="slot far" data-name="1 Far scenery" style="--x:560px; --y:60px; --w:460px; --h:260px"></div>
+  <div class="stage"><div class="panel"><!-- style="background-image:url(panel.png)" -->
+    <i class="keep" style="left:12%; top:14%; width:40%; height:42%"></i>
+  </div></div>
+  <div class="haze" style="top:44%"></div>
+  <div class="ground" style="left:560px; top:960px; width:420px"></div>
+  <div class="slot near" data-name="5 Hero" style="--x:500px; --y:400px; --w:540px; --h:600px"></div>
+  <!-- Headline block, sub-text, CTA and logos go here, above the hero's lower body -->
+  <div class="slot front" data-name="6 Foreground" style="--x:-80px; --y:930px; --w:520px; --h:220px"></div>
+</div>
+<script>
+  const show = () => document.querySelector('.poster').className = 'poster ' + location.hash.slice(1);
+  addEventListener('hashchange', show); show();
+</script>
+</html>

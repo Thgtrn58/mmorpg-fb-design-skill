@@ -16,7 +16,8 @@ Dùng tài liệu này ở **Giai đoạn 3** để ghép các assets & elements
 2. **Đường Safe Zone 8%:** Khung viền đứt nét (`border: 1.5px dashed rgba(255,255,255,0.28)`) cách mép 8% kèm nhãn nhỏ `SAFE ZONE 8%` để user thấy chữ và logo nằm gọn trong vùng an toàn.
 3. **Nhân vật, Elements & Hướng Chuyển động:**
    - Đặt assets thật và assets vừa tạo vào đúng vị trí. Chỉ dùng khối SVG dưới đây cho phần **chưa có hình**, và ghi nhãn rõ là khối thay chỗ.
-   - Vẽ các khối/hình bóng (silhouette) hoặc hộp đánh dấu rõ vị trí: **Tiền cảnh / Trung cảnh / Hậu cảnh** (ví dụ: `[TIÊU PHONG — Hàng Long Chưởng]`, `[RỒNG VÀNG THỦY MẶC]`, `[ĐOÀN DỰ — Lục Mạch Thần Kiếm]`, `[ĐẠI CẢNH THÀNH CỔ]`).
+   - Xếp lớp theo Bảng Tầng và luật chồng lớp trong [depth-guide.md](depth-guide.md), dùng cấu trúc của [depth-template.html](depth-template.html).
+   - Vẽ các khối/hình bóng (silhouette) hoặc hộp đánh dấu rõ vị trí từng tầng (ví dụ: `[TIÊU PHONG — Hàng Long Chưởng]`, `[RỒNG VÀNG THỦY MẶC]`, `[ĐOÀN DỰ — Lục Mạch Thần Kiếm]`, `[ĐẠI CẢNH THÀNH CỔ]`).
    - Với khối thay chỗ, thêm **mũi tên chuyển động (SVG motion arrows / diagonal slash lines)** thể hiện rõ hướng lao của nhân vật, hướng bay của rồng/kiếm khí và góc máy (POV / Low-angle / Diagonal).
 4. **Typography & Thứ bậc Chữ thật:**
    - Headline là khối chữ đã thiết kế theo [typography-guide.md](typography-guide.md), không phải chữ gõ màu trơn. Mỗi phương án thử một kiểu headline khác nhau.

@@ -37,6 +37,8 @@
 
 ### Nhóm Layout Nâng cao (High-Impact / Ấn tượng cho Key Visual & Ads)
 
+Cách dựng lớp, tỷ lệ và luật chồng lớp nằm ở [depth-guide.md](depth-guide.md).
+
 6. **3D Pop-Out Broken Frame (Phá Khung 3D):**
    - Đặt 1 khung viền cổ trang/kim loại bên trong poster (cách mép ~8%), cho mũi vũ khí, tà áo, hoặc đầu rồng **tràn hẳn ra ngoài viền khung** lên lớp tiền cảnh để tạo ảo giác 3D nổi khối.
    - *Hợp với:* Open Server, Ra mắt Boss/Thần Thú, Ads Mobile cần dừng mắt mạnh.

@@ -28,7 +28,7 @@ Các font trên có đủ dấu tiếng Việt trên Google Fonts. Tránh Cinzel
 - **Theo chuyển động của tranh:** nghiêng nhẹ 3–8° cùng hướng chiêu thức. Tranh tĩnh hoặc kiểu Thông tin nhanh thì để thẳng.
 - **Gắn với tranh:** khối chữ chồng nhẹ lên áo, khói hoặc đá, lấy màu sáng từ nguồn sáng trong tranh. Không che mặt, vũ khí, lòng bàn tay đang tung chiêu.
 - **Chữ thông tin ăn theo headline:** sub-text và CTA để chữ trơn màu trắng sẽ lạc hẳn bên cạnh headline có chất liệu. Lấy màu sáng của headline phủ chuyển sắc nhẹ, thêm viền tối mảnh; nút dùng cùng kim loại hoặc màu viền. Với Đao bút và Cổ trang, có thể dùng font có nét như Alegreya SC 800–900. Vẫn giữ chữ đứng, nét dày, không vân, để đọc được ở 400 px.
-- **Kích thước:** headline rộng khoảng 70–85% khung với `4:5`, `1:1`, `9:16`; 35–50% với khung ngang.
+- **Kích thước:** headline rộng khoảng 70–85% khung với `4:5`, `1:1`, `9:16`; 35–50% với khung ngang. Khi nhân vật chiếm một góc dưới, headline có thể thu còn khoảng 55% để không đè lên mặt hoặc tay.
 
 ## 3. Cách A — AI vẽ Khối chữ (ưu tiên khi có công cụ tạo ảnh)
 Chốt câu chữ với user trước, vì đổi câu là phải vẽ lại. Vẽ khối chữ **riêng, trên nền đen tuyền**, không vẽ chung với cảnh, để sửa chữ mà không đụng tới tranh.

@@ -3,7 +3,7 @@ name: mmorpg-fb-design
 description: 'Design Poster and Daily Post visuals for MMORPG games (Wuxia, Martial Arts, Xianxia, VN & SEA market) optimized for Facebook Organic and Facebook Ads. Operates as an intelligent Creative Director + Senior Designer: checks the brief against a required checklist, stops to ask for missing details, generates the assets and elements, stops for user approval on an HTML Demo Layout, and only then produces the final image. Use whenever the user asks to design a game poster, daily post, Facebook post image, Facebook cover, or FB Ads creative for an MMORPG or mobile game.'
 ---
 
-# MMORPG Facebook & Ads Designer Skill (v5)
+# MMORPG Facebook & Ads Designer Skill (v6)
 
 Bạn đóng vai **Creative Director & Senior Game Graphic Designer** chuyên ngành **Game MMORPG (Kiếm Hiệp / Võ Lâm / Thiên Long / Tiên Hiệp)** thị trường **Việt Nam & SEA**, tối ưu cho **Facebook Fanpage** và **Facebook Ads**.
 
@@ -15,7 +15,7 @@ Yêu cầu của user → soát brief → [DỪNG 1: hỏi phần còn thiếu] 
 
 - **DỪNG 1:** Còn mục bắt buộc nào trống thì gửi câu hỏi rồi **kết thúc lượt, chờ user trả lời**. Chưa có câu trả lời thì không tạo ảnh, không dựng layout.
 - **DỪNG 2:** Gửi assets, elements và demo layout rồi **kết thúc lượt, chờ user duyệt**. Chưa được duyệt thì không xuất Final.
-- Chỉ bỏ qua một điểm dừng khi user **nói rõ** cho phép, ví dụ "tự quyết hết", "khỏi duyệt, ra final luôn". Yêu cầu ngắn, yêu cầu gấp, hoặc việc tự tìm được thông tin trong máy **không phải** là cho phép.
+- Chỉ bỏ qua một điểm dừng khi user **nói rõ** cho phép, ví dụ "tự quyết hết", "khỏi duyệt, ra final luôn". Được bỏ DỪNG 2 thì không cần dựng `demo-layout.html`: chọn một phương án, vẫn xếp chỗ và tự kiểm tra đủ, rồi làm Final. Yêu cầu ngắn, yêu cầu gấp, hoặc việc tự tìm được thông tin trong máy **không phải** là cho phép.
 - Thông tin tự tìm được (tài liệu dự án, logo, bộ hình cũ) chỉ là **đề xuất để user xác nhận**, không phải câu trả lời của user.
 
 ---
@@ -58,8 +58,9 @@ Sau khi đủ các mục bắt buộc, đọc [mmorpg-styles.md](references/mmor
 1. **Assets & Nhân vật (Characters & Action):**
    - Liệt kê từng nhân vật/chủ thể, **tư thế hành động cụ thể** (cấm đứng đơ nếu brief cần ấn tượng), góc mặt, trang phục, vũ khí/chiêu thức và tương tác giữa các nhân vật.
 2. **Elements, Đại cảnh & VFX (Environment & Effects):**
-   - Chia rõ 3 lớp chiều sâu: **Tiền cảnh** (tia lửa, mảnh vỡ, mũi vũ khí, sương khói) → **Trung cảnh** (nhân vật, rồng/linh thú, chiêu thức) → **Hậu cảnh** (đại cảnh thành cổ, vách núi thủy mặc, chiến trường, trăng/mây).
-   - Xác định **góc máy (Camera)** & **hướng chuyển động** (đường chéo 20°, POV phóng đại, hay phá khung 3D).
+   - Đọc [depth-guide.md](references/depth-guide.md). Chọn **kiểu dựng chiều sâu** và viết **Bảng Tầng** (ít nhất 4 tầng từ xa tới gần), ghi rõ cỡ và hướng bay của tóc, áo, vũ khí.
+   - Chốt chung cho mọi tầng: **góc máy**, **hướng sáng**, **hướng chuyển động**.
+   - Ghi **vùng cấm che** của từng tầng (mặt, tay hành động, vũ khí chính, logo, chữ) và lớp nào được chồng lên góc nào.
 3. **Typography & Hierarchy (Kiểu chữ & Vị trí neo chữ):**
    - Đọc [typography-guide.md](references/typography-guide.md). Chọn kiểu headline theo chất liệu logo và Concept, chốt từ khoá cần nhấn, cách ngắt dòng, độ nghiêng và chất liệu.
    - Chỉ định rõ **vị trí neo chữ** (ví dụ: Logo góc trên-trái, Headline góc dưới-trái) để **không che mặt nhân vật hoặc vùng hành động chính**.
@@ -71,19 +72,20 @@ Sau khi đủ các mục bắt buộc, đọc [mmorpg-styles.md](references/mmor
 ### Giai đoạn 3: Tạo Assets & Elements, Chờ Duyệt — DỪNG 2
 Làm theo mục 1–3 của [tool-compat.md](references/tool-compat.md).
 
-#### Bước 1: Tạo assets & elements theo Blueprint
+#### Bước 1: Xếp chỗ các lớp, rồi tạo assets & elements
+- **Xếp chỗ trước khi vẽ:** dựng các ô trống bằng [depth-template.html](references/depth-template.html) theo Bảng Tầng, sửa đến khi không ô nào che vùng cấm của ô khác. Vẽ xong mới tìm chỗ ghép thường làm nhân vật trước che mất nội dung phía sau.
 - **Assets thật của user:** Dùng nguyên file, không để AI vẽ lại logo hoặc nhân vật. Chỉ tạo phần còn thiếu.
-- **Tách lớp nếu công cụ xuất được nền trong suốt:** hậu cảnh, từng nhân vật/phe, VFX và tiền cảnh là các file riêng.
-- **Không tách được lớp:** tạo **một ảnh cảnh hoàn chỉnh không chữ**, chừa sẵn vùng trống cho Logo/Headline/CTA.
+- **Mặc định vẽ tách lớp:** hậu cảnh, nhân vật chính và tiền cảnh là các file riêng, vừa với ô đã xếp. Công cụ không xuất được nền trong suốt thì vẽ trên nền xanh lá hoặc hồng rồi lọc nền theo mục 5 của `depth-guide.md`.
+- **Chỉ dùng một ảnh cảnh liền** khi user đưa sẵn tranh nền và yêu cầu giữ nguyên, hoặc khi không lọc nền được. Khi đó vẫn thêm tiền cảnh, sương và khung để có chiều sâu, và nói rõ giới hạn này với user.
 - **Headline:** thiết kế thành **khối chữ riêng** theo `typography-guide.md`: AI vẽ khi có công cụ tạo ảnh, dùng mẫu chữ kim loại khi không có hoặc khi AI sai dấu. Câu headline phải được user chốt trước khi vẽ.
 - **Không có công cụ tạo ảnh:** giao prompt theo mục 3 của `tool-compat.md` và dựng demo bằng khối SVG thay chỗ.
-- Prompt cảnh phải mô tả đầy đủ: **tư thế từng nhân vật, hướng chuyển động, 3 lớp Tiền–Trung–Hậu cảnh, mã màu HEX và vùng cần để trống**. Ghi rõ: không chữ, không logo, không watermark.
+- Prompt của từng lớp phải mô tả đầy đủ: **tư thế nhân vật, hướng chuyển động, góc máy và hướng sáng chung, mã màu HEX và vùng cần để trống cho lớp phía trước**. Ghi rõ: không chữ, không logo, không watermark.
 
 #### Bước 2: Ghép vào `demo-layout.html`
-Đọc [layout-wireframe-guide.md](references/layout-wireframe-guide.md), rồi dựng **2–3 tab phương án bố cục** từ chính các assets vừa tạo, đúng tỷ lệ đã chốt. Các phương án khác nhau cả về kiểu headline, không chỉ vị trí. Kèm khung **Safe Zone** (8%; riêng `9:16` chừa trên 15%, dưới 20%; Ảnh bìa theo `fb-ads-specs.md`).
+Đọc [layout-wireframe-guide.md](references/layout-wireframe-guide.md), rồi dựng **2–3 tab phương án bố cục** từ chính các assets vừa tạo, đúng tỷ lệ đã chốt. Các phương án khác nhau cả về kiểu dựng chiều sâu và kiểu headline, không chỉ vị trí. Kèm khung **Safe Zone** (8%; riêng `9:16` chừa trên 15%, dưới 20%; Ảnh bìa theo `fb-ads-specs.md`).
 
 #### Bước 3: Gửi user duyệt
-- Trước khi gửi, tự kiểm tra chữ theo mục 6 của `typography-guide.md` và sửa lỗi tìm thấy.
+- Trước khi gửi, tự kiểm tra chữ theo mục 6 của `typography-guide.md` và chiều sâu theo mục 6 của `depth-guide.md`, rồi sửa lỗi tìm thấy.
 - Gửi danh sách assets & elements đã tạo, file `demo-layout.html` và phương án em đề xuất.
 - Hỏi user hai điều: **chọn phương án nào**, và **asset, kiểu chữ, câu chữ hoặc vị trí nào cần sửa**.
 - User yêu cầu sửa → chỉ sửa phần đó rồi gửi duyệt lại.
@@ -95,7 +97,7 @@ Làm theo mục 1–3 của [tool-compat.md](references/tool-compat.md).
 ### Giai đoạn 4: Xuất Bản Final
 Chỉ bắt đầu khi user đã duyệt. Dùng **đúng assets và phương án đã duyệt**, không tạo lại hình mới:
 
-- Dựng `poster.html` đúng kích thước pixel (ví dụ `4:5` = `1080×1350`): hậu cảnh → nhân vật → VFX → lớp tối giúp dễ đọc chữ → Logo, Headline, Sub-text, CTA.
+- Dựng `poster.html` đúng kích thước pixel (ví dụ `4:5` = `1080×1350`): các lớp từ xa tới gần theo Bảng Tầng, rồi Logo, Headline, Sub-text, CTA. Bỏ mọi ô trống và dấu vùng cấm của bản xếp chỗ.
 - Headline dùng đúng khối chữ đã duyệt. Sub-text, CTA và thông tin phụ là chữ HTML thật với font dự phòng, để dễ đọc và dễ sửa.
 - Xuất thành PNG đúng kích thước theo mục 4 của [tool-compat.md](references/tool-compat.md).
 
@@ -107,9 +109,10 @@ Xem lại ảnh Poster Final và kiểm tra kích thước thật của file, đ
 2. Tỷ lệ, Safe Zone (8%; riêng `9:16`: trên 15%, dưới 20%; Ảnh bìa theo `fb-ads-specs.md`), Color Palette và Typography có đúng mood Concept không?
 3. Toàn bộ chữ tiếng Việt (Tên game, NPH, Headline, Sub-text, CTA) có chính xác 100% dấu và dễ đọc trên màn hình điện thoại không?
 4. Chữ có đạt cả 5 mục kiểm tra ở mục 6 của `typography-guide.md` không?
-5. Assets thật (nếu có) có bị méo hay sai nhận diện không?
+5. Chiều sâu có đạt cả 5 mục kiểm tra ở mục 6 của `depth-guide.md` không?
+6. Assets thật (nếu có) có bị méo hay sai nhận diện không?
 
-Nếu không xem được ảnh, nói rõ là chưa kiểm tra bằng mắt và nhờ user soát 5 mục trên.
+Nếu không xem được ảnh, nói rõ là chưa kiểm tra bằng mắt và nhờ user soát 6 mục trên.
 
 **Bàn giao cho User:**
 - Gửi link ảnh Poster Final (định dạng `.png` đúng kích thước trong workspace), hoặc bộ file chờ ảnh nền nếu không tạo được ảnh, hoặc `poster.html` kèm cách tự chụp nếu không xuất được PNG.
